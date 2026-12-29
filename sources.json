@@ -1,13 +1,13 @@
 {
-  "version": "1.0.116",
+  "version": "1.0.122",
   "systems": {
     "x86_64-linux": {
       "target": "linux-x86_64",
-      "hash": "sha256-lrfUNtdAXri02lrV/Z+XyQC41jF1aCqkHbEZpewcKcA="
+      "hash": "sha256-oTz3iSVWK/2YUX8nJnXXNfaIG0mDykCGK8id7o+eh/M="
     },
     "aarch64-linux": {
       "target": "linux-aarch64",
-      "hash": "sha256-psotDZNXm08DUDfnkeDCB5kppMkFzmGm/gN86CY28Hw="
+      "hash": "sha256-LFfYmOdLn7RijtaMrhl8jXv3kUFPOz5UG7CC9FQWcpY="
     }
   }
 }
